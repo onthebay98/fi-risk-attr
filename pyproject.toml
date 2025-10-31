@@ -1,0 +1,19 @@
+[project]
+name = "fi-risk-attr"
+version = "0.0.1"
+description = "Fixed-Income Risk & Attribution Dashboard"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
